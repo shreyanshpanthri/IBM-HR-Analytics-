@@ -1,2 +1,1 @@
-# IBM-HR-Analytics-
-**(236 characters)**  Exploratory data analysis and visualization of IBM's HR Employee Attrition dataset (1,470 employees, 35 features) using Python, Pandas &amp; Seaborn — uncovering key drivers of turnover like overtime, income, job role, and job satisfaction.
+Exploratory Data Analysis (EDA) of IBM HR Employee Attrition data (1,470 employees, 35 features) using Python, Pandas, Matplotlib, and Seaborn. Uncovers key factors influencing employee turnover, including overtime, income, job role, satisfaction, and work-life balance.
